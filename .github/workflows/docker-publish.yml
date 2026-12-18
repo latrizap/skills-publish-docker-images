@@ -8,16 +8,6 @@ on:
 permissions:
   contents: read
   packages: write
- name: Docker Publish
-
-on:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: read
-  packages: write
 
 jobs:
   build-and-push:
@@ -33,4 +23,4 @@ jobs:
       - name: Build and push Docker image
         run: |
           docker build . --tag ghcr.io/latrizap/skills-publish-docker-images/stackoverflown:main
-          docker push ghcr.io/latrizap/skills-publish-docker-images/stackoverflown:main 
+          docker push ghcr.io/latrizap/skills-publish-docker-images/stackoverflown:main
